@@ -116,7 +116,7 @@
       "dataset": "Motor Vehicle Safety Recalls Database",
       "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats",
       "scope": "model-year",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-07",
       "items": [
         {
           "number": "2023684",
@@ -239,7 +239,7 @@
       "dataset": "Motor Vehicle Safety Recalls Database",
       "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats",
       "scope": "model-year",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-07",
       "items": [
         {
           "number": "2026251",
@@ -397,7 +397,7 @@
       "dataset": "Motor Vehicle Safety Recalls Database",
       "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats",
       "scope": "model-year",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-07",
       "items": [
         {
           "number": "2026288",
@@ -586,7 +586,7 @@
       "dataset": "Motor Vehicle Safety Recalls Database",
       "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats",
       "scope": "model-year",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-07",
       "items": [
         {
           "number": "2026401",
@@ -783,7 +783,7 @@
       "dataset": "Motor Vehicle Safety Recalls Database",
       "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats",
       "scope": "model-year",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-07",
       "items": [
         {
           "number": "2019649",
@@ -941,8 +941,15 @@
       "dataset": "Motor Vehicle Safety Recalls Database",
       "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats",
       "scope": "model-year",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-07",
       "items": [
+        {
+          "number": "2026533",
+          "date": "2026-11-02",
+          "system": "Airbag",
+          "manufacturerNumber": "R0322",
+          "summary": "Issue: On certain vehicles, a software problem in the airbag control unit (ACU) could cause the airbag system to deactivate. If this happens, the airbags and seat belt pretensioners would not work in a crash. Note: This problem would cause the airbag warning light to turn on. For the Veloster model, this recall only affects Veloster N models. Safety Risk: Airbags and seat belt pretensioners that don't work could increase the risk of injury in a crash. Corrective Actions: Hyundai will notify owners in writing and advise you to take your vehicle to a dealer to update the ACU software."
+        },
         {
           "number": "2025636",
           "date": "2025-11-17",
@@ -1095,7 +1102,7 @@
       "dataset": "Motor Vehicle Safety Recalls Database",
       "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats",
       "scope": "model-year",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-07",
       "items": [
         {
           "number": "2024546",
@@ -1236,7 +1243,7 @@
       "dataset": "Motor Vehicle Safety Recalls Database",
       "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats",
       "scope": "model-year",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-07",
       "items": [
         {
           "number": "2024110",
@@ -1372,7 +1379,7 @@
       "dataset": "Motor Vehicle Safety Recalls Database",
       "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats",
       "scope": "model-year",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-07",
       "items": [
         {
           "number": "2026371",
@@ -1603,7 +1610,7 @@
       "dataset": "Motor Vehicle Safety Recalls Database",
       "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats",
       "scope": "model-year",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-07",
       "items": [
         {
           "number": "2026327",
@@ -1771,7 +1778,7 @@
       "dataset": "Motor Vehicle Safety Recalls Database",
       "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats",
       "scope": "model-year",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-07",
       "items": [
         {
           "number": "2024095",
@@ -1921,7 +1928,7 @@
       "dataset": "Motor Vehicle Safety Recalls Database",
       "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats",
       "scope": "model-year",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-07",
       "items": [
         {
           "number": "2024371",
@@ -2088,7 +2095,7 @@
       "dataset": "Motor Vehicle Safety Recalls Database",
       "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats",
       "scope": "model-year",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-07",
       "items": [
         {
           "number": "2025499",
@@ -2247,7 +2254,7 @@
       "dataset": "Motor Vehicle Safety Recalls Database",
       "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats",
       "scope": "model-year",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-07",
       "items": [
         {
           "number": "2026317",
@@ -2419,7 +2426,7 @@
       "dataset": "Motor Vehicle Safety Recalls Database",
       "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats",
       "scope": "model-year",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-07",
       "items": [
         {
           "number": "2024127",
@@ -2548,7 +2555,7 @@
       "dataset": "Motor Vehicle Safety Recalls Database",
       "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats",
       "scope": "model-year",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-07",
       "items": [
         {
           "number": "2026274",
@@ -2692,7 +2699,7 @@
       "dataset": "Motor Vehicle Safety Recalls Database",
       "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats",
       "scope": "model-year",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-07",
       "items": [
         {
           "number": "2025193",
@@ -2818,7 +2825,7 @@
       "dataset": "Motor Vehicle Safety Recalls Database",
       "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats",
       "scope": "model-year",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-07",
       "items": [
         {
           "number": "2026259",
@@ -3002,7 +3009,7 @@
       "dataset": "Motor Vehicle Safety Recalls Database",
       "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats",
       "scope": "model-year",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-07",
       "items": [
         {
           "number": "2025599",
@@ -3139,7 +3146,7 @@
       "dataset": "Motor Vehicle Safety Recalls Database",
       "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats",
       "scope": "model-year",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-07",
       "items": [
         {
           "number": "2026383",
@@ -3286,7 +3293,7 @@
       "dataset": "Motor Vehicle Safety Recalls Database",
       "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats",
       "scope": "model-year",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-07",
       "items": [
         {
           "number": "2026329",
